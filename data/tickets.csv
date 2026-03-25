@@ -1,0 +1,21 @@
+id,client,summary,category,subcategory,priority,status,sla_risk,days_escalated,created
+1001,Apex Financial,Outlook not syncing on new laptop,Microsoft 365,Outlook,P2,Open,No,,2026-03-24 09:15
+1002,Meridian Legal,Cannot access SharePoint site,Microsoft 365,SharePoint,P2,In Progress,Yes,,2026-03-24 10:00
+1003,Apex Financial,Printer not responding on 3rd floor,Hardware,Printer,P3,Open,No,,2026-03-24 11:30
+1004,Greenway Logistics,New starter AD account needed,Microsoft 365,Active Directory,P2,Open,No,,2026-03-25 08:00
+1005,Pinnacle Consulting,VPN drops every 30 minutes,Network,VPN,P2,In Progress,Yes,,2026-03-23 14:00
+1006,Meridian Legal,Teams calls dropping intermittently,Microsoft 365,Teams,P1,Escalated,Yes,2,2026-03-22 16:00
+1007,Greenway Logistics,Mac not joining domain,Hardware,Mac Support,P3,Open,No,,2026-03-25 09:00
+1008,Apex Financial,MFA not working after phone change,Microsoft 365,MFA,P2,Open,Yes,,2026-03-24 15:30
+1009,Pinnacle Consulting,Slow laptop performance,Hardware,Laptop,P3,In Progress,No,,2026-03-24 13:00
+1010,Apex Financial,File share permissions issue,Network,File Share,P2,Escalated,No,1,2026-03-24 08:45
+1011,Meridian Legal,OneDrive sync errors,Microsoft 365,OneDrive,P3,Open,No,,2026-03-25 07:30
+1012,Greenway Logistics,Monitor not detected after docking,Hardware,Peripheral,P3,Open,No,,2026-03-25 08:30
+1013,Pinnacle Consulting,Email quarantine release needed,Microsoft 365,Exchange,P3,Open,No,,2026-03-25 09:15
+1014,Apex Financial,Windows update stuck at 97%,Hardware,Patching,P2,In Progress,No,,2026-03-24 16:00
+1015,Meridian Legal,Guest Wi-Fi not working in boardroom,Network,WiFi,P2,Open,Yes,,2026-03-24 17:00
+1016,Greenway Logistics,Password reset for contractor,Microsoft 365,Active Directory,P3,Resolved,No,,2026-03-23 10:00
+1017,Pinnacle Consulting,Software install request - Adobe Pro,Hardware,Software Install,P3,Open,No,,2026-03-25 10:00
+1018,Apex Financial,Azure AD conditional access block,Microsoft 365,Azure AD,P1,Escalated,Yes,1,2026-03-24 11:00
+1019,Meridian Legal,Laptop for new starter setup,Hardware,Laptop,P3,In Progress,No,,2026-03-24 09:00
+1020,Greenway Logistics,DNS resolution failing intermittently,Network,DNS,P2,Open,Yes,,2026-03-24 14:30

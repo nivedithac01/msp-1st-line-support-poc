@@ -1,0 +1,9 @@
+id,type,user_name,client,status,due_date,notes
+AD001,New Starter,James Mitchell,Greenway Logistics,Pending,2026-03-26,Create AD account + M365 licence + laptop setup
+AD002,Leaver,Sarah Chen,Apex Financial,Pending,2026-03-25,Disable AD account + revoke M365 + collect equipment
+AD003,Mover,David Wright,Meridian Legal,Pending,2026-03-26,Update security groups + move OU + update distribution lists
+AD004,New Starter,Priya Patel,Pinnacle Consulting,Pending,2026-03-27,Create AD account + M365 licence + MFA enrolment
+AD005,Password Reset,Tom Harris,Greenway Logistics,Completed,2026-03-24,Emergency reset - account locked after 5 failed attempts
+AD006,Group Change,Lisa Brown,Apex Financial,Pending,2026-03-25,Add to Finance security group + SharePoint permissions
+AD007,New Starter,Alex Johnson,Meridian Legal,Completed,2026-03-23,Account created + laptop shipped
+AD008,Leaver,Mike Thompson,Pinnacle Consulting,Pending,2026-03-28,Disable AD + transfer mailbox to manager + archive OneDrive
